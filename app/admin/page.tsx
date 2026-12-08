@@ -42,6 +42,11 @@ const LOCAL_IMAGES: Record<string, {name: string, url: string}[]> = {
     { name: 'IMG_5714.jpg', url: '/Photo Slides/Celebrations/IMG_5714.jpg' },
     { name: 'IMG_5877.jpg', url: '/Photo Slides/Celebrations/IMG_5877.jpg' },
     { name: 'IMG_9435.jpg', url: '/Photo Slides/Celebrations/IMG_9435.jpg' },
+    { name: '1000131926.jpg', url: '/Photo Slides/Celebrations/1000131926.jpg' },
+    { name: '1000131927.jpg', url: '/Photo Slides/Celebrations/1000131927.jpg' },
+    { name: '1000131928.jpg', url: '/Photo Slides/Celebrations/1000131928.jpg' },
+    { name: '1000131929.jpg', url: '/Photo Slides/Celebrations/1000131929.jpg' },
+    { name: '1000131930.jpg', url: '/Photo Slides/Celebrations/1000131930.jpg' },
   ],
   'Mocktails': [
     { name: 'DSC06742.JPEG', url: '/Photo Slides/Cocktails/DSC06742.JPEG' },
