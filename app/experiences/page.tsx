@@ -78,6 +78,11 @@ const photoFolders: PhotoFolder[] = [
       '/Photo Slides/Celebrations/Delicate Flower-Celebrations-Amber Arrangement.jpg',
       '/Photo Slides/Celebrations/Delicate Flower-Celebrations-Punch Bowl.jpg',
       '/Photo Slides/Celebrations/Delicate Flower-Celebrations-Blue Wrapped Gift Arrangement.jpg',
+      '/Photo Slides/Celebrations/1000131926.jpg',
+      '/Photo Slides/Celebrations/1000131927.jpg',
+      '/Photo Slides/Celebrations/1000131928.jpg',
+      '/Photo Slides/Celebrations/1000131929.jpg',
+      '/Photo Slides/Celebrations/1000131930.jpg',
     ]
   },
   {
