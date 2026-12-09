@@ -57,7 +57,8 @@ function ChristmasPopupContent() {
             src="/images/christmas-popup-tablescape.png"
             alt="Christmas tablescape by Delicate Flowers"
             fill
-            className="object-cover object-top"
+            className="object-cover"
+            style={{ objectPosition: '50% 35%' }}
             priority
           />
           {/* gradient fades photo into the card below */}
@@ -104,7 +105,7 @@ function ChristmasPopupContent() {
 
           {/* Body copy */}
           <p className="font-serif text-white/75 text-sm leading-relaxed" style={{ fontStyle: 'italic' }}>
-            Let us transform your holiday gathering into an unforgettable experience — beautifully curated, down to every last detail.
+            Let us transform your holiday gathering into an unforgettable experience, beautifully curated down to every last detail.
           </p>
 
           {/* Small floral photo accent */}
