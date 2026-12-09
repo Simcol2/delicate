@@ -8,6 +8,7 @@ import Services from '@/components/sections/Services'
 import Gallery from '@/components/sections/Gallery'
 import DesignerModal from '@/components/ui/DesignerModal'
 import ContactModal from '@/components/ui/ContactModal'
+import ChristmasPopup from '@/components/ui/ChristmasPopup'
 import Footer from '@/components/footer/Footer'
 
 export default function Page() {
@@ -67,6 +68,8 @@ export default function Page() {
         isOpen={isContactModalOpen}
         onClose={() => setIsContactModalOpen(false)}
       />
+
+      <ChristmasPopup />
     </>
   )
 }
