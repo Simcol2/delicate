@@ -58,7 +58,7 @@ function ChristmasPopupContent() {
             alt="Christmas tablescape by Delicate Flowers"
             fill
             className="object-cover"
-            style={{ objectPosition: '50% 35%' }}
+            style={{ objectPosition: '50% 18%' }}
             priority
           />
           {/* gradient fades photo into the card below */}
